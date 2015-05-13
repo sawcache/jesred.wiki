@@ -22,7 +22,7 @@ Jesred 3.0 return the rewrited url in his standard output
 "_store-id_"     set the cache storage ID for this URL.
 
 ### Example
-redirect.rules conmfig file
+redirect.rules config file
 
     #Abort
     abort   .html
